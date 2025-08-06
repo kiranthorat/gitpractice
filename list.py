@@ -4,3 +4,4 @@ for item in list1:
 
 res=[x**2 for x in list1]
 print(res)
+print("List comprehension example:", res)
